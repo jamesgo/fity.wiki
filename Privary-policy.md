@@ -1,0 +1,1 @@
+Fity does not transmit any of your information off your desktop. All interactions with your data are local to your computer.
