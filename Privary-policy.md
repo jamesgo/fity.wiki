@@ -1,1 +1,1 @@
-Fity does not transmit any of your information off your desktop. All interactions with your data are local to your computer.
+Fity does not transmit any of your information off your desktop. All interactions with your data are local to your computer. If you have any concerns, the source code is published for your review: https://github.com/jamesgo/fity
